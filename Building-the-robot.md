@@ -1,5 +1,3 @@
-## Building the robot
-
 ### 1. Robot orientation
 Robot Orientation:
 
