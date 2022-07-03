@@ -1,4 +1,4 @@
-## Setting up the firmware
+
 ### 1. Robot Settings
 Go to the config folder and open lino_base_config.h. Uncomment the base, motor driver and IMU you want to use for your robot. For example:
 
